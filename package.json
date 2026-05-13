@@ -1,0 +1,15 @@
+{
+  "name": "laser-cutting-starter",
+  "version": "0.1.0",
+  "description": "Starter kit — Laser Cutting Kata",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "node --env-file=.env --watch --experimental-strip-types src/index.ts",
+    "start": "node --env-file=.env --experimental-strip-types src/index.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
