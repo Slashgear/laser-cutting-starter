@@ -72,3 +72,7 @@ npx @openapitools/openapi-generator-cli generate \
 2. **Calculer un placement** — positionner chaque pièce sur le support (`x`, `y`, `flipped`)
 3. **Soumettre le plan** — `POST /orders/{id}/cutting-plan`
 4. **Écouter les résultats en temps réel** — `GET /stream/orders` (SSE)
+
+## Licence
+
+[WTFPL](LICENSE) — faites-en ce que vous voulez.

@@ -2,6 +2,7 @@
   "name": "laser-cutting-starter",
   "version": "0.1.0",
   "description": "Starter kit — Laser Cutting Kata",
+  "license": "WTFPL",
   "type": "module",
   "engines": { "node": ">=22" },
   "scripts": {
